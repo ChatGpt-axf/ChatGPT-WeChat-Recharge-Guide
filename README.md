@@ -1,5 +1,7 @@
 # 2026 国内 ChatGPT 微信充值教程：Plus / Pro 自助开通详细步骤
 
+> [查看完整教程目录](https://github.com/ChatGpt-axf/chatgpt-plus-pro-cn-guide#订阅与充值教程)
+
 国内用户想要开通 ChatGPT Plus 或 Pro，经常会遇到没有海外信用卡、银行卡支付失败、不知道如何完成订阅等问题。
 
 那么，ChatGPT 能不能使用微信付款？微信付款后如何获取充值卡密？充值完成后又该怎么检查会员状态？
